@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>围棋 — Го</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="go.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header header-nav">
+      <div class="title">围棋</div>
+      <div class="subtitle">Го — классическая стратегия</div>
+      <nav class="tabs">
+        <a class="tab" href="index.html">五子棋</a>
+        <span class="tab tab-active">围棋</span>
+      </nav>
+    </header>
+
+    <section class="panel">
+      <div class="status" id="status">Ход: Черные</div>
+      <div class="score" id="score">Пленные: Ч 0 · Б 0 · Коми 6.5</div>
+      <div class="score-result" id="result"></div>
+      <div class="controls">
+        <button id="passBtn" class="btn">Пас</button>
+        <button id="undoBtn" class="btn" disabled>Отменить ход</button>
+        <button id="restartBtn" class="btn">Новая игра</button>
+        <button id="toggleHintsBtn" class="btn">Подсказки: Вкл</button>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <div id="board" class="board" aria-label="Игровое поле">
+        <div id="playfield" class="playfield"></div>
+      </div>
+      <div id="winBanner" class="win-banner" hidden></div>
+    </section>
+
+    <section class="rules">
+      <div class="rules-title">Правила (японские)</div>
+      <ul class="rules-list">
+        <li>Ход — поставить камень на пересечение линий.</li>
+        <li>Группа без свобод (либертей) снимается с доски.</li>
+        <li>Самоубийство запрещено.</li>
+        <li>Ко: нельзя сразу повторить позицию.</li>
+        <li>Два паса подряд завершают игру и запускают подсчет.</li>
+      </ul>
+      <div class="rules-note">В режиме подсчета кликай по группам, чтобы отметить мертвые. Они считаются пленными соперника.</div>
+    </section>
+  </div>
+
+  <script src="go.js"></script>
+</body>
+</html>

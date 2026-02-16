@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>五子棋 — Гомоку</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header header-nav">
+      <div class="title">五子棋</div>
+      <div class="subtitle">Гомоку — 5 в ряд</div>
+      <nav class="tabs">
+        <span class="tab tab-active">五子棋</span>
+        <a class="tab" href="go.html">围棋</a>
+      </nav>
+    </header>
+
+    <section class="panel">
+      <div class="status" id="status">Ход: Черные</div>
+      <div class="controls">
+        <button id="restartBtn" class="btn">Новая игра</button>
+        <button id="undoBtn" class="btn" disabled>Отменить ход</button>
+        <button id="toggleHintsBtn" class="btn">Подсказки: Вкл</button>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <div id="board" class="board" aria-label="Игровое поле">
+        <div id="playfield" class="playfield"></div>
+      </div>
+      <div id="winBanner" class="win-banner" hidden>
+        <div class="win-text" id="winText"></div>
+        <button id="playAgainBtn" class="btn btn-ghost">Играть снова</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Управление: кликай по клетке. Первый ход — черные.
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
